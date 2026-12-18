@@ -1,0 +1,24 @@
+{
+  "window_title_keywords": [
+    "Oracle Applications",
+    "Oracle E-Business Suite",
+    "Oracle EBS"
+  ],
+  "screenshot_dir": "screenshots",
+  "steps": [
+    {
+      "action": "find_and_click",
+      "image": "assets/refresh.png",
+      "confidence": 0.9,
+      "timeout": 15
+    },
+    {
+      "action": "wait",
+      "seconds": 3
+    },
+    {
+      "action": "screenshot",
+      "filename": "erp_result.png"
+    }
+  ]
+}

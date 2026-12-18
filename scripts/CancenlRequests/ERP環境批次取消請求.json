@@ -1,0 +1,68 @@
+{
+  "version": 1,
+  "window": {
+    "title": "Oracle Applications - test build at 2026/12/15",
+    "width": 1944,
+    "height": 1152,
+    "screen_width": 1920,
+    "screen_height": 1200,
+    "scale_percent": 150
+  },
+  "steps": [
+    {
+      "action": "click",
+      "x": 201,
+      "y": 198,
+      "button": "left",
+      "delay": 1.235,
+      "anchor": {
+        "path": "C:\\Users\\wusm\\.vscode\\Python\\erp_click\\scripts\\CancenlRequests\\Step1.png",
+        "sha256": "d708c80aee3ddb9ee17fc01e6af4c73ff7bac8c7cf1a5c8c2b2720647a31d352"
+      }
+    },
+    {
+      "action": "click",
+      "x": 180,
+      "y": 863,
+      "button": "left",
+      "delay": 1.968,
+      "anchor": {
+        "path": "C:\\Users\\wusm\\.vscode\\Python\\erp_click\\scripts\\CancenlRequests\\Step2.png",
+        "sha256": "25cf5ec6c0a16c60fd022e75c11672bd4f25c10b02fe1a3ac07b3a500b8ad593"
+      }
+    },
+    {
+      "action": "click",
+      "x": 1059,
+      "y": 660,
+      "button": "left",
+      "delay": 1.797,
+      "anchor": {
+        "path": "C:\\Users\\wusm\\.vscode\\Python\\erp_click\\scripts\\CancenlRequests\\Step3.png",
+        "sha256": "542ce798cdc5ae85734a882dbb5ec8e2bc5b9e9a6b904d3c773166dac5ecb73d"
+      }
+    },
+    {
+      "action": "click",
+      "x": 1160,
+      "y": 686,
+      "button": "left",
+      "delay": 1.219,
+      "anchor": {
+        "path": "C:\\Users\\wusm\\.vscode\\Python\\erp_click\\scripts\\CancenlRequests\\Step4.png",
+        "sha256": "6580d0fd9e396c34639a05a8e8ff5f19b286fe2cf62e255fd495709f306451d4"
+      }
+    },
+    {
+      "action": "click",
+      "x": 220,
+      "y": 201,
+      "button": "left",
+      "delay": 1.844,
+      "anchor": {
+        "path": "C:\\Users\\wusm\\.vscode\\Python\\erp_click\\scripts\\CancenlRequests\\Step5.png",
+        "sha256": "e2190c9f7775cafe2ae7c5c52b3adde94cfc449002c3a865327826ab1020e5c0"
+      }
+    }
+  ]
+}
